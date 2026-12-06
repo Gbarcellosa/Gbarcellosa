@@ -1,6 +1,6 @@
 # SOC N1 Labs
 
-Repositório de estudos práticos voltados à preparação para oportunidades de entrada em **SOC N1 / Security Operations**.
+Área de estudos práticos voltados à preparação para oportunidades de entrada em **SOC N1 / Security Operations**.
 
 Este espaço será atualizado conforme os laboratórios forem realmente executados. Cada prática deve conter objetivo, ambiente, procedimento, evidências, análise e conclusão. Não serão registrados resultados fictícios nem atividades apenas planejadas como concluídas.
 
@@ -8,30 +8,22 @@ Este espaço será atualizado conforme os laboratórios forem realmente executad
 
 | ID | Laboratório | Status |
 |---|---|---|
-| SOC-001 | Introdução à análise de logs e eventos | Planejado |
+| SOC-001 | [Primeira análise de eventos de autenticação no Windows](./SOC-001-log-analysis/README.md) | Roteiro pronto — execução pendente |
 | SOC-002 | Investigação de tentativas de autenticação | Planejado |
 | SOC-003 | Fundamentos de análise de tráfego de rede | Planejado |
 | SOC-004 | Triagem de alerta simulado e registro de incidente | Planejado |
 | SOC-005 | Consultas e investigação básica em ferramenta SIEM | Planejado |
 
-## Estrutura prevista
+## Estrutura
 
 ```text
 labs-soc-n1/
 ├── README.md
 ├── SOC-001-log-analysis/
 │   └── README.md
-├── SOC-002-authentication-events/
-│   └── README.md
-├── SOC-003-network-traffic/
-│   └── README.md
-├── SOC-004-alert-triage/
-│   └── README.md
 └── templates/
     └── incident-report.md
 ```
-
-As pastas de cada laboratório serão criadas quando a respectiva prática começar.
 
 ## Modelo de documentação
 
@@ -45,13 +37,15 @@ Para cada exercício, registrar:
 6. **Análise:** o que foi observado e quais hipóteses foram consideradas.
 7. **Conclusão:** resultado, limitações e próximos passos.
 
+Use o [modelo de registro de incidente](./templates/incident-report.md) quando a atividade envolver triagem ou investigação de um evento.
+
 ## Regras de segurança
 
 - Utilizar somente laboratórios próprios, ambientes autorizados e dados de treinamento.
 - Não publicar senhas, tokens, chaves, dados pessoais ou logs sensíveis.
 - Anonimizar endereços e identificadores quando necessário.
 - Não executar testes contra sistemas de terceiros sem autorização explícita.
-- Diferenciar fatos observados de hipóteses durante a análise.
+- Diferenciar fatos observados de hipóteses.
 
 ## Objetivo de aprendizagem
 
