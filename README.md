@@ -1,46 +1,50 @@
 # Gabriel Abreu
 
-**Cybersecurity Student | Security Automation | SOC N1 | AppSec**
+**SOC N1 | Cybersecurity Student | Security Operations & Automation**
 
-Estudante de Análise e Desenvolvimento de Sistemas, em transição para Cibersegurança. Tenho base em desenvolvimento de software, suporte técnico, automação com Python, APIs e bancos de dados. Atualmente direciono meus estudos para fundamentos de segurança da informação, análise de eventos, resposta a incidentes, automação de segurança e segurança de aplicações.
+Estudante de Análise e Desenvolvimento de Sistemas, em transição para Cibersegurança, com foco principal em **SOC N1 (Security Operations Center)**. Tenho base em suporte técnico, desenvolvimento de software, Python, APIs e bancos de dados. Estou direcionando meus estudos para monitoramento, análise inicial de alertas, investigação de eventos, redes, sistemas operacionais e resposta a incidentes.
 
-Meu objetivo é construir uma carreira em Cibersegurança com foco em aprendizado prático, documentação técnica e evolução consistente.
+Meu objetivo é conquistar uma oportunidade de estágio ou posição júnior em operações de segurança, contribuindo com raciocínio analítico, documentação, resolução de problemas e vontade de aprender.
 
-## Foco atual
+## Foco profissional: SOC N1
 
-- **Security Operations (SOC N1):** fundamentos de monitoramento, análise inicial de alertas, eventos e investigação.
-- **Security Automation:** Python, integração de APIs e automação de tarefas.
-- **Application Security (AppSec):** fundamentos de segurança no desenvolvimento, validação de entradas e identificação de riscos em aplicações.
-- **Fundamentos:** redes, sistemas operacionais, Linux, controles de acesso e boas práticas de segurança.
+- Monitoramento e triagem inicial de alertas de segurança.
+- Leitura e interpretação de logs de sistemas e aplicações.
+- Fundamentos de redes: TCP/IP, DNS, HTTP/HTTPS, portas e protocolos.
+- Fundamentos de Windows e Linux.
+- Noções de SIEM, correlação de eventos e indicadores de comprometimento.
+- Registro, classificação, escalonamento e documentação de incidentes.
+- Python para apoiar tarefas repetitivas e automação operacional.
 
-> Estou em formação na área. Os tópicos acima representam meu direcionamento de estudos, não uma declaração de experiência profissional em segurança.
+**Importante:** estou em formação. Os tópicos acima representam meu plano de desenvolvimento e não experiência profissional prévia em SOC.
 
-## Base técnica
+## Competências técnicas
 
-| Área | Tecnologias e conhecimentos |
+| Área | Base atual |
 |---|---|
-| Programação | Python, Java, JavaScript |
-| Desenvolvimento | Spring Boot, APIs REST, React |
-| Dados | SQL, PostgreSQL, SQLite |
-| Automação | Python, integração de APIs, manipulação de dados |
-| Ferramentas | Git, GitHub, VS Code |
-| Suporte técnico | Manutenção de computadores, instalação e configuração de software, diagnóstico inicial de hardware e software, configuração básica de roteadores |
+| Suporte técnico | Manutenção de computadores, instalação e configuração de software, diagnóstico inicial de hardware/software e configuração básica de roteadores |
+| Programação | Python, Java e JavaScript |
+| Desenvolvimento | Spring Boot, APIs REST e React |
+| Dados | SQL, PostgreSQL e SQLite |
+| Automação | Scripts Python, integração de APIs e manipulação de dados |
+| Ferramentas | Git, GitHub e VS Code |
 
-## Projetos
+## Laboratórios e estudos de SOC
 
-Organizei meus projetos por competências. Os projetos anteriores continuam disponíveis e fazem parte da minha trajetória técnica.
+Estou estruturando uma trilha prática para documentar exercícios reproduzíveis, evidências, análise e conclusão. Os laboratórios serão publicados à medida que forem executados.
 
-### Segurança e estudos
+- **[SOC N1 Labs](./labs-soc-n1/README.md)** — índice de estudos, laboratórios e modelo de documentação.
+- Próximas práticas: fundamentos de logs Windows/Linux, análise de eventos de autenticação, investigação básica de tráfego e triagem de alertas simulados.
 
-Estou estruturando esta área para publicar laboratórios, scripts, write-ups e documentação de práticas de segurança conforme forem concluídos. Não apresento exercícios planejados como resultados já realizados.
+## Projetos em destaque
 
 ### Automação e integração
 
-**[LeadHunter](https://github.com/Gbarcellosa/leadhunter)** — aplicação local em Python para pesquisa e organização de empresas, com integração a serviços do OpenStreetMap, banco SQLite, dashboard e exportação para Excel. Demonstra experiência prática com APIs, tratamento de dados e automação. O repositório público contém atualmente a documentação do projeto.
+**[LeadHunter](https://github.com/Gbarcellosa/leadhunter)** — aplicação local em Python para pesquisa e organização de empresas, com integração a serviços do OpenStreetMap, banco SQLite, dashboard e exportação para Excel. Demonstra contato prático com APIs, tratamento de dados e automação.
 
-### Desenvolvimento e fundamentos
+### Desenvolvimento e fundamentos técnicos
 
-**[EcoDenúncia](https://github.com/Gbarcellosa/Projec-facul)** — aplicação PWA com backend Java/Spring Boot e PostgreSQL. Projeto relevante para estudar segurança de aplicações, validação de entradas, configuração de CORS, gerenciamento de credenciais e evolução de controles de acesso.
+**[EcoDenúncia](https://github.com/Gbarcellosa/Projec-facul)** — aplicação PWA com backend Java/Spring Boot e PostgreSQL. É uma base de estudo para aprofundar validação de entradas, CORS, gerenciamento de credenciais, logs e controles de acesso.
 
 **[Cadastro de Colaboradores Java](https://github.com/Gbarcellosa/cadastro-colaboradores-java)** — projeto Java com fundamentos de orientação a objetos, organização de código e regras de negócio.
 
@@ -48,9 +52,11 @@ Estou estruturando esta área para publicar laboratórios, scripts, write-ups e 
 
 ### Dados e projetos pessoais
 
-**[Projetos em Dados](https://github.com/Gbarcellosa/projetos-em-dados)** — estudos e projetos envolvendo Python, SQL, Excel e análise de dados.
+**[Projetos em Dados](https://github.com/Gbarcellosa/projetos-em-dados)** — estudos envolvendo Python, SQL, Excel e análise de dados.
 
 **[Presente do seu dev](https://github.com/Gbarcellosa/Presente_do_seu_dev)** — projeto pessoal de desenvolvimento e apresentação visual.
+
+Os projetos anteriores permanecem disponíveis e representam minha trajetória em tecnologia. Eles não são apresentados como projetos de segurança.
 
 ## Formação
 
@@ -58,9 +64,9 @@ Estou estruturando esta área para publicar laboratórios, scripts, write-ups e 
 - **Técnico em Informática** — Colégio Seta Osasco.
 - **Desenvolvimento Web e Mobile** — SENAI (40 horas).
 
-## Objetivo profissional
+## Objetivo
 
-Busco uma oportunidade de estágio ou posição júnior em Cibersegurança, especialmente em SOC N1, automação de segurança ou AppSec. Quero contribuir com minha base em TI e desenvolvimento enquanto evoluo por meio de prática, estudo e colaboração com equipes técnicas.
+Busco estágio ou oportunidade júnior em **SOC N1 / Security Operations**, onde possa aplicar minha base em TI, desenvolver experiência com monitoramento e análise de eventos e evoluir junto a uma equipe de segurança.
 
 ## Contato
 
@@ -69,4 +75,4 @@ Busco uma oportunidade de estágio ou posição júnior em Cibersegurança, espe
 
 ---
 
-*Aprender, praticar, documentar e evoluir com consistência.*
+*Estudar, investigar, documentar e evoluir com consistência.*
