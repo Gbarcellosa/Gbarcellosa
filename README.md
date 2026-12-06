@@ -1,122 +1,72 @@
 # Gabriel Abreu
 
-Desenvolvedor em formação | Software Development | Data Analytics
+**Cybersecurity Student | Security Automation | SOC N1 | AppSec**
 
-Sou estudante de Análise e Desenvolvimento de Sistemas, com interesse em construir soluções com foco em desenvolvimento back-end, APIs e análise de dados aplicada ao negócio. Meu objetivo é unir lógica de programação, organização de dados e autonomia para construir projetos úteis, bem estruturados e fáceis de manter.
+Estudante de Análise e Desenvolvimento de Sistemas, em transição para Cibersegurança. Tenho base em desenvolvimento de software, suporte técnico, automação com Python, APIs e bancos de dados. Atualmente direciono meus estudos para fundamentos de segurança da informação, análise de eventos, resposta a incidentes, automação de segurança e segurança de aplicações.
 
-## Sobre mim
+Meu objetivo é construir uma carreira em Cibersegurança com foco em aprendizado prático, documentação técnica e evolução consistente.
 
-Atualmente, meu perfil está focado em duas frentes:
+## Foco atual
 
-- Desenvolvimento de software: Java, Spring Boot, APIs REST, HTML, CSS, JavaScript e React.
-- Análise de dados: Python, SQL, Pandas, Excel, Power BI e automação de processos.
+- **Security Operations (SOC N1):** fundamentos de monitoramento, análise inicial de alertas, eventos e investigação.
+- **Security Automation:** Python, integração de APIs e automação de tarefas.
+- **Application Security (AppSec):** fundamentos de segurança no desenvolvimento, validação de entradas e identificação de riscos em aplicações.
+- **Fundamentos:** redes, sistemas operacionais, Linux, controles de acesso e boas práticas de segurança.
 
-Busco evoluir como profissional com projetos práticos, arquitetura simples, documentação clara e código com propósito.
+> Estou em formação na área. Os tópicos acima representam meu direcionamento de estudos, não uma declaração de experiência profissional em segurança.
+
+## Base técnica
+
+| Área | Tecnologias e conhecimentos |
+|---|---|
+| Programação | Python, Java, JavaScript |
+| Desenvolvimento | Spring Boot, APIs REST, React |
+| Dados | SQL, PostgreSQL, SQLite |
+| Automação | Python, integração de APIs, manipulação de dados |
+| Ferramentas | Git, GitHub, VS Code |
+| Suporte técnico | Manutenção de computadores, instalação e configuração de software, diagnóstico inicial de hardware e software, configuração básica de roteadores |
+
+## Projetos
+
+Organizei meus projetos por competências. Os projetos anteriores continuam disponíveis e fazem parte da minha trajetória técnica.
+
+### Segurança e estudos
+
+Estou estruturando esta área para publicar laboratórios, scripts, write-ups e documentação de práticas de segurança conforme forem concluídos. Não apresento exercícios planejados como resultados já realizados.
+
+### Automação e integração
+
+**[LeadHunter](https://github.com/Gbarcellosa/leadhunter)** — aplicação local em Python para pesquisa e organização de empresas, com integração a serviços do OpenStreetMap, banco SQLite, dashboard e exportação para Excel. Demonstra experiência prática com APIs, tratamento de dados e automação. O repositório público contém atualmente a documentação do projeto.
+
+### Desenvolvimento e fundamentos
+
+**[EcoDenúncia](https://github.com/Gbarcellosa/Projec-facul)** — aplicação PWA com backend Java/Spring Boot e PostgreSQL. Projeto relevante para estudar segurança de aplicações, validação de entradas, configuração de CORS, gerenciamento de credenciais e evolução de controles de acesso.
+
+**[Cadastro de Colaboradores Java](https://github.com/Gbarcellosa/cadastro-colaboradores-java)** — projeto Java com fundamentos de orientação a objetos, organização de código e regras de negócio.
+
+**[Duas Asas](https://github.com/Gbarcellosa/duas-asas)** — landing page em React + Vite, com foco em desenvolvimento frontend, estrutura de aplicação e experiência do usuário.
+
+### Dados e projetos pessoais
+
+**[Projetos em Dados](https://github.com/Gbarcellosa/projetos-em-dados)** — estudos e projetos envolvendo Python, SQL, Excel e análise de dados.
+
+**[Presente do seu dev](https://github.com/Gbarcellosa/Presente_do_seu_dev)** — projeto pessoal de desenvolvimento e apresentação visual.
 
 ## Formação
 
-- Análise e Desenvolvimento de Sistemas — em formação
-
-## Tecnologias
-
-### Desenvolvimento
-
-- Java
-- Spring Boot
-- APIs REST
-- Orientação a Objetos
-- HTML
-- CSS
-- JavaScript
-- React
-- PostgreSQL
-- Git e GitHub
-
-### Análise de dados
-
-- Python
-- SQL
-- Pandas
-- Excel
-- Power BI
-- SQLite
-- Automação de processos
-
-## Projetos em destaque
-
-### EcoDenúncia
-Projeto de denúncia de resíduos com aplicação web e backend em Java/Spring Boot.
-
-- Front-end e experiência do usuário
-- API para envio e consulta de denúncias
-- Persistência em PostgreSQL
-- Arquitetura simples para aplicação de cadastro e visualização
-
-Repositório: https://github.com/Gbarcellosa/Projec-facul
-
-### Cadastro de Colaboradores Java
-Sistema de cadastro e gestão de colaboradores em Java, com foco em fundamentos de orientação a objetos.
-
-- Herança
-- Polimorfismo
-- Encapsulamento
-- Validação de entradas
-- Cálculo de salário por tipo de colaborador
-
-Repositório: https://github.com/Gbarcellosa/cadastro-colaboradores-java
-
-### Projetos em Dados
-Repositório dedicado à construção de uma vitrine em análise de dados, estudos práticos e exploração de dados.
-
-- Python
-- SQL
-- Excel
-- Power BI
-- Visualização e organização de informações
-
-Repositório: https://github.com/Gbarcellosa/projetos-em-dados
-
-### Duas Asas
-Landing page desenvolvida em React para apresentação de marca e serviços.
-
-- Interface responsiva
-- Estrutura moderna em React + Vite
-- Organização de conteúdo e comunicação visual
-
-Repositório: https://github.com/Gbarcellosa/duas-asas
-
-### Presente do seu dev
-Projeto pessoal com foco em apresentação e experiência visual.
-
-- Conteúdo pessoal
-- Apresentação diferenciada
-- Projeto de uso pessoal e identidade visual
-
-Repositório: https://github.com/Gbarcellosa/Presente_do_seu_dev
-
-## Perfil profissional
-
-Minha trajetória está sendo construída com foco em:
-
-- lógica de programação
-- desenvolvimento de soluções reais
-- análise de dados para suporte à decisão
-- organização de projetos em GitHub
-- evolução contínua em tecnologia
-
-A ideia é desenvolver uma carreira híbrida, combinando software e dados, com atenção à qualidade, clareza e boa prática de desenvolvimento.
-
-## Conecte-se comigo
-
-- LinkedIn: https://www.linkedin.com/in/gabriel-abreu-829b553bb/
-- GitHub: https://github.com/Gbarcellosa
-
-Contato: disponível via LinkedIn e GitHub. E-mail pessoal não foi publicado neste perfil.
+- **Análise e Desenvolvimento de Sistemas** — Universidade Anhembi Morumbi (em andamento).
+- **Técnico em Informática** — Colégio Seta Osasco.
+- **Desenvolvimento Web e Mobile** — SENAI (40 horas).
 
 ## Objetivo profissional
 
-Buscar oportunidades de estágio, projetos colaborativos e experiências que me permitam aplicar meus conhecimentos em desenvolvimento, back-end e análise de dados, enquanto continuo evoluindo como profissional.
+Busco uma oportunidade de estágio ou posição júnior em Cibersegurança, especialmente em SOC N1, automação de segurança ou AppSec. Quero contribuir com minha base em TI e desenvolvimento enquanto evoluo por meio de prática, estudo e colaboração com equipes técnicas.
+
+## Contato
+
+- **LinkedIn:** [Gabriel Abreu](https://www.linkedin.com/in/gabriel-abreu-829b553bb/)
+- **GitHub:** [Gbarcellosa](https://github.com/Gbarcellosa)
 
 ---
 
-"Construir soluções úteis, aprender com prática e evoluir com consistência."
+*Aprender, praticar, documentar e evoluir com consistência.*
