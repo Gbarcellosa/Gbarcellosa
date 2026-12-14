@@ -1,39 +1,19 @@
-## opaaa, salve aee
-
-<!--
-**Gbarcellosa/Gbarcellosa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
 # Gabriel Abreu
 
-Desenvolvedor em formação | Software Development | Data Analytics
+Estudante de Análise e Desenvolvimento de Sistemas | Técnico em Informática | Suporte Técnico N1
 
-Sou estudante de Análise e Desenvolvimento de Sistemas, com interesse em construir soluções com foco em desenvolvimento back-end, APIs e análise de dados aplicada ao negócio. Meu objetivo é unir lógica de programação, organização de dados e autonomia para construir projetos úteis, bem estruturados e fáceis de manter.
+Sou estudante de Análise e Desenvolvimento de Sistemas e técnico em Informática, com interesse em oportunidades de suporte técnico N1, help desk e service desk. Tenho conhecimentos complementares em desenvolvimento de software e análise de dados, aplicados em projetos pessoais e acadêmicos.
 
 ## Sobre mim
 
-Atualmente, meu perfil está focado em duas frentes:
-
-- Desenvolvimento de software: Java, Spring Boot, APIs REST, HTML, CSS, JavaScript e React.
-- Análise de dados: Python, SQL, Pandas, Excel, Power BI e automação de processos.
-
-Busco evoluir como profissional com projetos práticos, arquitetura simples, documentação clara e código com propósito.
+Meu foco profissional é suporte técnico e atendimento ao usuário. Também estudo e desenvolvo projetos nas áreas de software e dados, que complementam minha formação em tecnologia.
 
 ## Formação
 
 - Análise e Desenvolvimento de Sistemas — em formação
+- Técnico em Informática
 
-## Tecnologias
+## Conhecimentos complementares
 
 ### Desenvolvimento
 
@@ -59,6 +39,15 @@ Busco evoluir como profissional com projetos práticos, arquitetura simples, doc
 - Automação de processos
 
 ## Projetos em destaque
+
+### Leadhunter
+CRM local de prospecção que utiliza dados do OpenStreetMap.
+
+- Python
+- SQLite
+- OpenStreetMap
+
+Repositório: https://github.com/Gbarcellosa/leadhunter
 
 ### EcoDenúncia
 Projeto de denúncia de resíduos com aplicação web e backend em Java/Spring Boot.
@@ -112,15 +101,7 @@ Repositório: https://github.com/Gbarcellosa/Presente_do_seu_dev
 
 ## Perfil profissional
 
-Minha trajetória está sendo construída com foco em:
-
-- lógica de programação
-- desenvolvimento de soluções reais
-- análise de dados para suporte à decisão
-- organização de projetos em GitHub
-- evolução contínua em tecnologia
-
-A ideia é desenvolver uma carreira híbrida, combinando software e dados, com atenção à qualidade, clareza e boa prática de desenvolvimento.
+Busco oportunidades para iniciar ou desenvolver minha trajetória em suporte técnico N1, help desk ou service desk, enquanto amplio meus conhecimentos em tecnologia. Desenvolvimento de software e análise de dados seguem como áreas complementares de estudo e prática.
 
 ## Conecte-se comigo
 
@@ -128,10 +109,6 @@ A ideia é desenvolver uma carreira híbrida, combinando software e dados, com a
 - GitHub: https://github.com/Gbarcellosa
 
 Contato: disponível via LinkedIn e GitHub. E-mail pessoal não foi publicado neste perfil.
-
-## Objetivo profissional
-
-Buscar oportunidades de estágio, projetos colaborativos e experiências que me permitam aplicar meus conhecimentos em desenvolvimento, back-end e análise de dados, enquanto continuo evoluindo como profissional.
 
 ---
 
