@@ -59,6 +59,11 @@ Projeto de denúncia de resíduos com aplicação web e backend em Java/Spring B
 
 Repositório: https://github.com/Gbarcellosa/Projec-facul
 
+### BusinessKit Lite
+Controle de estoque, financeiro e clientes para pequenos negócios em planilha Excel, com relatório gerado por script Python (demonstração com dados fictícios).
+
+Repositório: https://github.com/Gbarcellosa/businesskit-lite
+
 ### Cadastro de Colaboradores Java
 Sistema de cadastro e gestão de colaboradores em Java, com foco em fundamentos de orientação a objetos.
 
